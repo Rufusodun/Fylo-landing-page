@@ -1,0 +1,1011 @@
+@media screen and (max-width: 430px) {
+  * {
+    margin: 0;
+  }
+  body {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 400;
+  }
+
+  #header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5%;
+  }
+
+  .logo {
+    padding-top: 7%;
+    padding-left: 10%;
+  }
+
+  ul > nav > a {
+    color: black;
+    text-decoration: none;
+  }
+
+  .nav-link {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-top: 17%;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 400;
+  }
+
+  #wrapper-1 {
+    display: flex;
+    flex-wrap: wrap;
+
+    margin-inline: 45px;
+  }
+  #heading-1 {
+    display: flex;
+    flex-wrap: wrap;
+
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .h {
+    padding-bottom: 20px;
+    font-family: url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+    font-size: 35px;
+    font-weight: 700;
+  }
+  .p {
+    padding-bottom: 5px;
+  }
+
+  .email {
+    margin-top: 20px;
+
+    padding: 10px 60px;
+    padding-left: 15px;
+  }
+
+  .but {
+    margin-top: 10px;
+    padding: 10px 85px;
+    color: white;
+    background-color: hsl(224, 93%, 58%);
+    border-style: none;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+
+  .imggg {
+    width: 100%;
+    padding-top: 50px;
+  }
+  .imgggg {
+    width: 100%;
+  }
+
+  .hh {
+    padding-bottom: 25px;
+    font-family: url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+    font-size: 19px;
+    font-weight: 700;
+
+    text-align: center;
+  }
+  .pp {
+    padding-bottom: 5px;
+  }
+
+  .how {
+    padding-bottom: 15px;
+  }
+
+  .back {
+    height: 150px;
+  }
+
+  .brr {
+    background-color: hsl(240, 75%, 98%);
+  }
+
+  #wrapper-2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-inline: 22px;
+  }
+  #heading-2 {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .fyl {
+    color: hsl(170, 45%, 43%);
+    padding-top: 30px;
+    padding-left: 15%;
+    padding-bottom: 30px;
+    text-align: center;
+  }
+
+  #bod {
+    margin-inline: 22px;
+    background-color: white;
+    width: 100%;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.25);
+  }
+  #ava {
+    display: flex;
+  }
+  .avatar {
+    border-radius: 50%;
+  }
+  .kyle {
+    font-weight: bold;
+  }
+  .bur {
+    margin-left: 8px;
+    margin-top: 9px;
+  }
+
+  #wrapper-3 {
+    height: 300px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background: hsl(238, 22%, 44%);
+    height: auto;
+  }
+  #heading-3 {
+    display: flex;
+    flex-wrap: wrap;
+    margin-inline: 60px;
+
+    color: white;
+  }
+  .eee {
+    padding-top: 5%;
+    padding-left: 7%;
+  }
+  .eeee {
+    padding-top: 2%;
+    padding-right: 12%;
+    padding-bottom: 20%;
+  }
+
+  .hhh {
+    font-size: 20px;
+    padding-left: %;
+    padding-top: 70px;
+    padding-bottom: 20px;
+    font-family: url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+    font-weight: 700;
+  }
+
+  .emaill {
+    padding: 8px 65px;
+    padding-left: 5px;
+  }
+
+  .get {
+    font-size: 14px;
+    color: white;
+    padding: 10px 40px;
+    background-color: hsl(224, 93%, 58%);
+    border-style: none;
+    border-radius: 6px;
+  }
+
+  #wrapper-4 {
+    background-color: hsl(243, 87%, 12%);
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+
+  .foot {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+  #heading-4 {
+    color: hsl(0, 0%, 75%);
+  }
+  .pppp {
+    margin-top: 20px;
+    margin-bottom: 5px;
+  }
+
+  .fylo {
+    color: hsl(170, 45%, 43%);
+    font-size: 20px;
+    text-decoration: none;
+  }
+
+  .ff {
+    color: hsl(0, 0%, 75%);
+  }
+
+  .fy {
+    padding-top: 100px;
+  }
+  .fyyy {
+    padding-top: 50px;
+  }
+  .fyyyy {
+    padding-top: 60px;
+    padding-bottom: 40px;
+    padding-left: 40%;
+  }
+  .fyloo {
+    color: hsl(0, 0%, 75%);
+    padding-top: 20%;
+    padding-bottom: 10%;
+  }
+
+  #fb {
+    font-size: 25px;
+    padding-right: 5%;
+  }
+
+  .aau {
+    text-decoration: none;
+    color: hsl(0, 0%, 75%);
+  }
+}
+
+@media screen and (min-width: 577px) and (max-width: 768px) {
+  * {
+    margin: 0;
+  }
+  body {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 400;
+  }
+
+  #header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35%;
+  }
+
+  .logo {
+    padding-top: 7%;
+    padding-left: 10%;
+  }
+
+  ul > nav > a {
+    color: black;
+    text-decoration: none;
+  }
+
+  .nav-link {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-top: 30%;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 400;
+  }
+
+  #wrapper-1 {
+    display: flex;
+    flex-wrap: wrap;
+
+    margin-inline: 60px;
+  }
+  #heading-1 {
+    display: flex;
+    flex-wrap: wrap;
+
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .h {
+    padding-bottom: 20px;
+    font-family: url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+    font-size: 35px;
+    font-weight: 700;
+  }
+  .p {
+    padding-bottom: 5px;
+  }
+  .ttt {
+    padding-top: 20px;
+    padding-left: 5%;
+  }
+  .email {
+    margin-top: 20px;
+    padding: 10px 60px;
+    padding-left: 15px;
+  }
+
+  .but {
+    padding: 10px 60px;
+    color: white;
+    background-color: hsl(224, 93%, 58%);
+    border-style: none;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+
+  .imggg {
+    width: 100%;
+    padding-top: 50px;
+  }
+  .imgggg {
+    width: 100%;
+  }
+
+  .hh {
+    padding-bottom: 25px;
+    font-family: url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+    font-size: 19px;
+    font-weight: 700;
+    padding-left: 25%;
+    text-align: center;
+  }
+  .pp {
+    padding-bottom: 5px;
+  }
+
+  .how {
+    padding-bottom: 15px;
+  }
+
+  .back {
+    height: 150px;
+  }
+
+  .brr {
+    background-color: hsl(240, 75%, 98%);
+  }
+
+  #wrapper-2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-inline: 50px;
+  }
+  #heading-2 {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .what {
+    padding-left: 10%;
+  }
+  .fyl {
+    color: hsl(170, 45%, 43%);
+    padding-top: 30px;
+    padding-left: 35%;
+    padding-bottom: 30px;
+    text-align: center;
+  }
+
+  #bod {
+    margin-inline: 70px;
+    background-color: white;
+    width: 100%;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.25);
+  }
+  #ava {
+    display: flex;
+  }
+  .avatar {
+    border-radius: 50%;
+  }
+  .kyle {
+    font-weight: bold;
+  }
+  .bur {
+    margin-left: 8px;
+    margin-top: 9px;
+  }
+
+  #wrapper-3 {
+    height: 300px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background: hsl(238, 22%, 44%);
+    height: auto;
+  }
+  #heading-3 {
+    display: flex;
+    flex-wrap: wrap;
+    margin-inline: 60px;
+
+    color: white;
+  }
+  .eee {
+    padding-top: 5%;
+    padding-left: 5%;
+  }
+  .eeee {
+    padding-top: 5%;
+    padding-right: 12%;
+    padding-bottom: 20%;
+  }
+
+  .hhh {
+    font-size: 20px;
+
+    padding-top: 70px;
+    padding-bottom: 20px;
+    font-family: url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+    font-weight: 700;
+  }
+
+  .emaill {
+    padding: 8px 65px;
+    padding-left: 5px;
+  }
+
+  .get {
+    font-size: 14px;
+    color: white;
+    padding: 10px 40px;
+    background-color: hsl(224, 93%, 58%);
+    border-style: none;
+    border-radius: 6px;
+  }
+
+  #wrapper-4 {
+    background-color: hsl(243, 87%, 12%);
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+
+  .foot {
+    display: flex;
+
+    flex-wrap: wrap;
+  }
+  #heading-4 {
+    color: hsl(0, 0%, 75%);
+  }
+  .pppp {
+    margin-top: 20px;
+    margin-bottom: 5px;
+  }
+
+  .fylo {
+    color: hsl(170, 45%, 43%);
+    font-size: 20px;
+    text-decoration: none;
+  }
+
+  .ff {
+    padding-left: 10%;
+    padding-right: 30%;
+    color: hsl(0, 0%, 75%);
+  }
+
+  .fy {
+    padding-right: 10%;
+    padding-top: 100px;
+  }
+  .fyyy {
+    padding-left: 10%;
+    padding-top: 50px;
+  }
+  .fyyyy {
+    padding-top: 60px;
+    padding-bottom: 40px;
+    padding-left: 50%;
+  }
+  #mobile-logo {
+    padding-left: 47%;
+  }
+  .fyloo {
+    color: hsl(0, 0%, 75%);
+    padding-top: 20%;
+    padding-bottom: 10%;
+  }
+
+  #fb {
+    font-size: 25px;
+    padding-right: 5%;
+    padding-bottom: 10px;
+  }
+
+  .aau {
+    text-decoration: none;
+    color: hsl(0, 0%, 75%);
+  }
+}
+
+@media screen and (min-width: 769px) and (max-width: 992px) {
+  * {
+    margin: 0;
+  }
+  body {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 400;
+  }
+
+  #header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35%;
+  }
+
+  .logo {
+    padding-top: 7%;
+    padding-left: 10%;
+  }
+
+  ul > nav > a {
+    color: black;
+    text-decoration: none;
+  }
+
+  .nav-link {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-top: 30%;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 400;
+  }
+
+  #wrapper-1 {
+    display: flex;
+    flex-wrap: wrap;
+
+    margin-inline: 60px;
+  }
+  #heading-1 {
+    display: flex;
+    flex-wrap: wrap;
+
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .h {
+    padding-bottom: 20px;
+    font-family: url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+    font-size: 35px;
+    font-weight: 700;
+  }
+  .p {
+    padding-bottom: 5px;
+  }
+  .ttt {
+    padding-top: 20px;
+    padding-left: 5%;
+  }
+  .email {
+    margin-top: 20px;
+    padding: 10px 60px;
+    padding-left: 15px;
+  }
+
+  .but {
+    padding: 10px 60px;
+    color: white;
+    background-color: hsl(224, 93%, 58%);
+    border-style: none;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+
+  .imggg {
+    width: 100%;
+    padding-top: 50px;
+  }
+  .imgggg {
+    width: 100%;
+  }
+
+  .hh {
+    padding-bottom: 25px;
+    font-family: url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+    font-size: 19px;
+    font-weight: 700;
+    padding-left: 25%;
+    text-align: center;
+  }
+  .pp {
+    padding-bottom: 5px;
+  }
+
+  .how {
+    padding-bottom: 15px;
+  }
+
+  .back {
+    height: 150px;
+  }
+
+  .brr {
+    background-color: hsl(240, 75%, 98%);
+  }
+
+  #wrapper-2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-inline: 50px;
+  }
+  #heading-2 {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .what {
+    padding-left: 10%;
+  }
+  .fyl {
+    color: hsl(170, 45%, 43%);
+    padding-top: 30px;
+    padding-left: 35%;
+    padding-bottom: 30px;
+    text-align: center;
+  }
+
+  #bod {
+    margin-inline: 70px;
+    background-color: white;
+    width: 100%;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.25);
+  }
+  #ava {
+    display: flex;
+  }
+  .avatar {
+    border-radius: 50%;
+  }
+  .kyle {
+    font-weight: bold;
+  }
+  .bur {
+    margin-left: 8px;
+    margin-top: 9px;
+  }
+
+  #wrapper-3 {
+    height: 300px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background: hsl(238, 22%, 44%);
+    height: auto;
+  }
+  #heading-3 {
+    display: flex;
+    flex-wrap: wrap;
+    margin-inline: 60px;
+
+    color: white;
+  }
+  .eee {
+    padding-top: 5%;
+    padding-left: 5%;
+  }
+  .eeee {
+    padding-top: 5%;
+    padding-right: 12%;
+    padding-bottom: 20%;
+  }
+
+  .hhh {
+    font-size: 20px;
+
+    padding-top: 70px;
+    padding-bottom: 20px;
+    font-family: url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+    font-weight: 700;
+  }
+
+  .emaill {
+    padding: 8px 65px;
+    padding-left: 5px;
+  }
+
+  .get {
+    font-size: 14px;
+    color: white;
+    padding: 10px 40px;
+    background-color: hsl(224, 93%, 58%);
+    border-style: none;
+    border-radius: 6px;
+  }
+
+  #wrapper-4 {
+    background-color: hsl(243, 87%, 12%);
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+
+  .foot {
+    display: flex;
+
+    flex-wrap: wrap;
+  }
+  #heading-4 {
+    color: hsl(0, 0%, 75%);
+  }
+  .pppp {
+    margin-top: 20px;
+    margin-bottom: 5px;
+  }
+
+  .fylo {
+    color: hsl(170, 45%, 43%);
+    font-size: 20px;
+    text-decoration: none;
+  }
+
+  .ff {
+    padding-left: 10%;
+    padding-right: 30%;
+    color: hsl(0, 0%, 75%);
+  }
+
+  .fy {
+    padding-right: 10%;
+    padding-top: 100px;
+  }
+  .fyyy {
+    padding-left: 10%;
+    padding-top: 50px;
+  }
+  .fyyyy {
+    padding-top: 60px;
+    padding-bottom: 40px;
+    padding-left: 50%;
+  }
+  #mobile-logo {
+    padding-left: 47%;
+  }
+  .fyloo {
+    color: hsl(0, 0%, 75%);
+    padding-top: 20%;
+    padding-bottom: 10%;
+  }
+
+  #fb {
+    font-size: 25px;
+    padding-right: 5%;
+    padding-bottom: 10px;
+  }
+
+  .aau {
+    text-decoration: none;
+    color: hsl(0, 0%, 75%);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Open Sans', sans-serif;
+  }
+
+  #header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 60px;
+  }
+
+  .nav-link a {
+    text-decoration: none;
+    color: hsl(243, 87%, 12%);
+    margin-left: 40px;
+    font-size: 16px;
+    font-family: 'Raleway', sans-serif;
+  }
+
+  #wrapper-1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 60px;
+  }
+
+  #heading-1 {
+    max-width: 500px;
+  }
+
+  .h {
+    font-size: 40px;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    color: hsl(243, 87%, 12%);
+    margin-bottom: 10px;
+  }
+
+  .p {
+    font-size: 18px;
+    color: hsl(243, 87%, 12%);
+    margin-bottom: 10px;
+  }
+
+  .email {
+    padding: 15px;
+    width: 320px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+  }
+  .ttt {
+    padding-top: 1rem;
+  }
+  .but {
+    padding: 15px 35px;
+    margin-left: 10px;
+    background-color: hsl(224, 93%, 58%);
+    border: none;
+    color: white;
+    border-radius: 3px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  .imgggg {
+    width: 550px;
+  }
+
+  .back img {
+    display: block;
+    width: 100%;
+    margin-top: 40px;
+  }
+
+  #wrapper-2 {
+    background-color: hsl(240, 75%, 98%);
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 60px;
+    align-items: center;
+  }
+
+  #heading-2 {
+    max-width: 500px;
+  }
+
+  .hh {
+    font-size: 32px;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+
+  .pp,
+  .pppp,
+  .how {
+    font-size: 17px;
+    line-height: 1.6;
+    color: hsl(243, 87%, 12%);
+  }
+
+  .fyl {
+    margin-top: 20px;
+    color: hsl(170, 45%, 43%);
+    font-weight: 600;
+  }
+
+  .fyl a {
+    color: hsl(170, 45%, 43%);
+    text-decoration: none;
+  }
+
+  #bod {
+    background: white;
+    width: 330px;
+    padding: 30px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    margin-top: 40px;
+  }
+
+  #ava {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+  }
+
+  .avatar {
+    border-radius: 50%;
+  }
+
+  .bur {
+    margin-left: 10px;
+  }
+
+  .kyle {
+    font-weight: bold;
+  }
+
+  #wrapper-3 {
+    background-color: hsl(238, 22%, 44%);
+    color: white;
+    padding: 70px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  #heading-3 {
+    max-width: 450px;
+  }
+
+  .hhh {
+    font-size: 32px;
+    font-family: 'Raleway';
+    font-weight: 700;
+    margin-bottom: 15px;
+  }
+
+  .ppp {
+    font-size: 17px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  .emaill {
+    padding: 15px;
+    width: 300px;
+    border-radius: 3px;
+    border: none;
+  }
+
+  .get {
+    margin-left: 10px;
+    padding: 10px 25px;
+    background-color: hsl(224, 93%, 58%);
+    border: none;
+    color: white;
+    border-radius: 3px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  #wrapper-4 {
+    background-color: hsl(243, 87%, 12%);
+    padding: 80px 60px;
+    color: hsl(0, 0%, 75%);
+  }
+
+  .foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .fyloo {
+    width: 120px;
+    margin-bottom: 20px;
+  }
+
+  .ff ul,
+  .fy ul,
+  .fyyy ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .aau {
+    color: hsl(0, 0%, 75%);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+  }
+
+  .fyyyy {
+    display: flex;
+    gap: 15px;
+    padding-top: 20px;
+  }
+
+  #fb {
+    font-size: 22px;
+    cursor: pointer;
+  }
+}
